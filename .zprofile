@@ -7,9 +7,6 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 # Rust (cargo)
 [ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
 
-# Node (nvm)
-export NVM_DIR="$HOME/.nvm"
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
 
 # Yarn
 export PATH="$HOME/.yarn/bin:$HOME/.config/yarn/global/node_modules/.bin:$PATH"

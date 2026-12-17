@@ -1,4 +1,3 @@
-cat > ~/.zshrc <<'EOF'
 # Powerlevel10k instant prompt (keep at top)
 if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]; then
   source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
@@ -57,4 +56,3 @@ bindkey '^I' _tab_accept_or_complete
 
 # Syntax highlighting MUST be last
 source "${HOMEBREW_PREFIX:-/opt/homebrew}/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
-EOF
