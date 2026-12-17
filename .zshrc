@@ -41,3 +41,24 @@ bindkey '^I' _tab_accept_or_complete
 
 # Syntax highlighting must stay last
 source "${HOMEBREW_PREFIX:-/opt/homebrew}/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
+
+# Bigger, shared, de-duplicated history
+HISTFILE=~/.zsh_history
+HISTSIZE=50000
+SAVEHIST=50000
+setopt SHARE_HISTORY HIST_IGNORE_ALL_DUPS HIST_REDUCE_BLANKS
+
+# fzf: Ctrl+R fuzzy history search, Ctrl+T fuzzy file finder
+source <(fzf --zsh)
+
+# zoxide: smarter cd (type "z proj" to jump to ~/Projects)
+eval "$(zoxide init zsh)"
+
+# Handy aliases
+alias ll="eza -la --icons --git --group-directories-first"
+alias cat="bat --paging=never"
+alias gs="git status"
+alias gl="git log --oneline --graph --decorate -20"
+
+# direnv: per-project environment variables
+eval "$(direnv hook zsh)"

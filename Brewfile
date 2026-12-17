@@ -4,26 +4,44 @@ tap "microsoft/mssql-release", trusted: { formulae: ["msodbcsql1"] }
 brew "astro"
 # Official Amazon AWS command-line interface
 brew "awscli"
+# Clone of cat(1) with syntax highlighting and Git integration
+brew "bat"
 # Parser generator
 brew "bison"
+# Resource monitor. C++ version and continuation of bashtop and bpytop
+brew "btop"
+# Load/unload environment variables based on $PWD
+brew "direnv"
+# Embeddable SQL OLAP Database Management System
+brew "duckdb"
 # Modern, maintained replacement for ls
 brew "eza"
+# Simple, fast and user-friendly alternative to find
+brew "fd"
 # Fast Lexical Analyzer, generates Scanners (tokenizers)
 brew "flex"
+# Command-line fuzzy finder written in Go
+brew "fzf"
 # GitHub command-line tool
 brew "gh"
 # Distributed revision control system
 brew "git"
+# Syntax-highlighting pager for git and diff output
+brew "git-delta"
 # Git extension for versioning large files
 brew "git-lfs"
 # Kubernetes package manager
 brew "helm"
 # User-friendly cURL replacement (command-line HTTP client)
 brew "httpie"
+# Lightweight and flexible command-line JSON processor
+brew "jq"
 # Kubernetes CLI To Manage Your Clusters In Style!
 brew "k9s"
 # Kubernetes command-line interface
 brew "kubernetes-cli"
+# Simple terminal UI for git commands
+brew "lazygit"
 # Mac App Store command-line interface
 brew "mas"
 # Fast and user friendly build system
@@ -38,10 +56,18 @@ brew "pandoc"
 brew "powerlevel10k"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.13"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
 # CLI for snowflake
 brew "snowflake-cli"
+# Official tldr client written in Rust
+brew "tlrc"
 # Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
+# Terminal spreadsheet multitool for discovering and arranging data
+brew "visidata"
+# Shell extension to navigate your filesystem faster
+brew "zoxide"
 # Fish-like fast/unobtrusive autosuggestions for zsh
 brew "zsh-autosuggestions"
 # Fish shell like syntax highlighting for zsh
@@ -114,4 +140,5 @@ vscode "vscjava.vscode-maven"
 vscode "vscjava.vscode-spring-boot-dashboard"
 vscode "vscode-icons-team.vscode-icons"
 vscode "zhuangtongfa.material-theme"
+uv "harlequin"
 npm "corepack"
