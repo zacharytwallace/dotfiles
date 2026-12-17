@@ -1,10 +1,7 @@
 tap "databricks/tap"
 tap "microsoft/mssql-release", trusted: { formulae: ["msodbcsql1"] }
-tap "oven-sh/bun", trusted: { formulae: ["bun"] }
 # To build and run Airflow DAGs locally and interact with the Astronomer API
 brew "astro"
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.13"
 # Official Amazon AWS command-line interface
 brew "awscli"
 # Parser generator
@@ -27,6 +24,8 @@ brew "httpie"
 brew "k9s"
 # Kubernetes command-line interface
 brew "kubernetes-cli"
+# Mac App Store command-line interface
+brew "mas"
 # Fast and user friendly build system
 brew "meson"
 # Port scanning utility for large networks
@@ -35,10 +34,10 @@ brew "nmap"
 brew "ollama"
 # Swiss-army knife of markup format conversion
 brew "pandoc"
-# Object-relational database system
-brew "postgresql@14"
 # Theme for zsh
 brew "powerlevel10k"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.13"
 # CLI for snowflake
 brew "snowflake-cli"
 # Extremely fast Python package installer and resolver, written in Rust
@@ -63,6 +62,7 @@ cask "postman"
 cask "rectangle"
 # Network protocol analyzer
 cask "wireshark-app"
+mas "The Unarchiver", id: 425424353
 vscode "anysphere.cpptools"
 vscode "anysphere.csharp"
 vscode "anysphere.cursorpyright"
@@ -115,4 +115,3 @@ vscode "vscjava.vscode-spring-boot-dashboard"
 vscode "vscode-icons-team.vscode-icons"
 vscode "zhuangtongfa.material-theme"
 npm "corepack"
-npm "omniroute"
