@@ -1,0 +1,5 @@
+harlequin
+jupyterlab
+pre-commit
+ruff
+sqlfluff
